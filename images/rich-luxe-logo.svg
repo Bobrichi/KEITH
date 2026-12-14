@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Rich Luxe monogram</title>
+  <circle cx="60" cy="60" r="55" fill="#171915" stroke="#c9a66b" stroke-width="2"/>
+  <circle cx="60" cy="60" r="48" fill="none" stroke="#c9a66b" stroke-opacity=".45"/>
+  <text x="60" y="79" text-anchor="middle" fill="#f1efe8" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="-7">R<tspan fill="#c9a66b">L</tspan></text>
+</svg>

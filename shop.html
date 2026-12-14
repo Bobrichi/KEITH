@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171915">
+  <meta name="description" content="Shop makeup, skincare, hair care, wigs, nail essentials, and beauty tools at Rich Glam Studio in Kampala.">
+  <title>Beauty Shop | Rich Glam Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body class="home-page brand-page shop-page">
+  <div class="home-announcement">
+    <span>YOUR BEAUTY, YOUR WAY</span>
+    <span aria-hidden="true">✳</span>
+    <a href="services.html">Beauty services for your next big moment <span aria-hidden="true">→</span></a>
+  </div>
+  <header class="home-header">
+    <a href="index.html" class="home-brand" aria-label="Rich Glam Studio home">
+      <img src="images/rich-glam-studio-logo.svg" alt="" class="home-logo">
+      <span>Rich <span>Glam Studio</span></span>
+    </a>
+    <a class="home-search-link" href="#shop-products" aria-label="Browse beauty products">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.2"></circle><path d="m15.4 15.4 5 5"></path></svg>
+    </a>
+    <button class="home-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="home-nav" id="primary-navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">Our story</a>
+      <a href="services.html">Services</a>
+      <a class="is-current" href="shop.html" aria-current="page">Shop</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="home-header-cta" href="contact.html">Book a visit <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="page-masthead shop-masthead">
+      <p class="home-eyebrow"><span></span> The Rich Glam Studio beauty shop</p>
+      <h1>Your beauty shelf.<br><em>All in one place.</em></h1>
+      <p>Shop makeup, skincare, hair and wig care, nails, and beauty tools. Add your picks to a bag and send your order to us on WhatsApp.</p>
+      <span class="page-masthead-index">THE BEAUTY SHOP &nbsp; / &nbsp; 05</span>
+    </section>
+
+    <section class="shop-content" id="shop-products" aria-labelledby="shop-heading">
+      <div class="shop-heading">
+        <div>
+          <p class="home-eyebrow"><span></span> A little something for your routine</p>
+          <h2 id="shop-heading">Beauty essentials<br><em>picked for you.</em></h2>
+        </div>
+        <button class="shop-cart-button" type="button" data-cart-open aria-haspopup="dialog">
+          Your bag <span data-cart-count aria-live="polite">0</span>
+        </button>
+      </div>
+      <p class="shop-price-note">Choose your products and send us your order. We’ll confirm availability and pricing with you before payment.</p>
+
+      <div class="shop-filters" role="group" aria-label="Filter products by category">
+        <button type="button" data-shop-filter="all" aria-pressed="true">All beauty</button>
+        <button type="button" data-shop-filter="makeup" aria-pressed="false">Makeup</button>
+        <button type="button" data-shop-filter="skincare" aria-pressed="false">Skincare</button>
+        <button type="button" data-shop-filter="hair" aria-pressed="false">Hair & wigs</button>
+        <button type="button" data-shop-filter="nails" aria-pressed="false">Nails</button>
+        <button type="button" data-shop-filter="tools" aria-pressed="false">Tools</button>
+      </div>
+
+      <div class="shop-grid">
+        <article class="shop-product" data-shop-product data-product-id="foundation" data-product-category="makeup" data-product-name="Everyday complexion makeup">
+          <div class="shop-product-image"><img src="images/cosmetic-makeup.jpg" alt="Makeup products for a natural everyday look" loading="lazy"><span>MAKEUP</span></div>
+          <div class="shop-product-copy"><h3>Everyday complexion makeup</h3><p>Build your base and create a smooth, even-looking finish.</p><span class="shop-price">Ask for price</span><button type="button" data-add-to-bag="foundation">Add to bag <span aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="shop-product" data-shop-product data-product-id="lipstick" data-product-category="makeup" data-product-name="Lip colour">
+          <div class="shop-product-image"><img src="images/cosmetic-lipstick.jpg" alt="Lipstick and lip colour products" loading="lazy"><span>MAKEUP</span></div>
+          <div class="shop-product-copy"><h3>Lip colour</h3><p>Find a finishing shade for everyday wear or a special occasion.</p><span class="shop-price">Ask for price</span><button type="button" data-add-to-bag="lipstick">Add to bag <span aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="shop-product" data-shop-product data-product-id="face-cream" data-product-category="skincare" data-product-name="Moisturizing face cream">
+          <div class="shop-product-image"><img src="images/cosmetic-serum.jpg" alt="Moisturizing face cream for a daily beauty routine" loading="lazy"><span>SKINCARE</span></div>
+          <div class="shop-product-copy"><h3>Moisturizing face cream</h3><p>A nourishing cream to add to your daily skincare routine.</p><span class="shop-price">Ask for price</span><button type="button" data-add-to-bag="face-cream">Add to bag <span aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="shop-product" data-shop-product data-product-id="skincare-set" data-product-category="skincare" data-product-name="Daily skincare essentials">
+          <div class="shop-product-image"><img src="images/cosmetic-skincare.jpg" alt="Skincare products for a daily beauty routine" loading="lazy"><span>SKINCARE</span></div>
+          <div class="shop-product-copy"><h3>Daily skincare essentials</h3><p>Explore cleansers and nourishing basics for your everyday routine.</p><span class="shop-price">Ask for price</span><button type="button" data-add-to-bag="skincare-set">Add to bag <span aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="shop-product" data-shop-product data-product-id="hair-care" data-product-category="hair" data-product-name="Hair care essentials">
+          <div class="shop-product-image"><img src="images/cosmetic-haircare.jpg" alt="Hair dryer, straightener, brush, and styling tools" loading="lazy"><span>HAIR & WIGS</span></div>
+          <div class="shop-product-copy"><h3>Hair styling tools</h3><p>Explore helpful tools for styling your natural hair, weave, or wig.</p><span class="shop-price">Ask for price</span><button type="button" data-add-to-bag="hair-care">Add to bag <span aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="shop-product" data-shop-product data-product-id="wig" data-product-category="hair" data-product-name="Wigs and extensions">
+          <div class="shop-product-image"><img src="images/service-extensions.jpg" alt="A bundle of hair extensions ready for styling" loading="lazy"><span>HAIR & WIGS</span></div>
+          <div class="shop-product-copy"><h3>Wigs & extensions</h3><p>Ask us about available styles, lengths, textures, and wig care.</p><span class="shop-price">Ask for price</span><button type="button" data-add-to-bag="wig">Add to bag <span aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="shop-product" data-shop-product data-product-id="nail-care" data-product-category="nails" data-product-name="Nail colour and care">
+          <div class="shop-product-image"><img src="images/cosmetic-nails.jpg" alt="Nail polish and nail care essentials" loading="lazy"><span>NAILS</span></div>
+          <div class="shop-product-copy"><h3>Nail colour & care</h3><p>Polish and little essentials for an at-home manicure moment.</p><span class="shop-price">Ask for price</span><button type="button" data-add-to-bag="nail-care">Add to bag <span aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="shop-product" data-shop-product data-product-id="brush-set" data-product-category="tools" data-product-name="Makeup brush set">
+          <div class="shop-product-image"><img src="images/cosmetic-brushes.jpg" alt="Makeup brushes and beauty tools" loading="lazy"><span>TOOLS</span></div>
+          <div class="shop-product-copy"><h3>Makeup brush set</h3><p>Beauty tools for blending, detailing, and finishing your look.</p><span class="shop-price">Ask for price</span><button type="button" data-add-to-bag="brush-set">Add to bag <span aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="shop-product" data-shop-product data-product-id="beauty-kit" data-product-category="tools" data-product-name="Beauty tools and accessories">
+          <div class="shop-product-image"><img src="images/beauty-hero.jpg" alt="Beauty tools and makeup essentials" loading="lazy"><span>TOOLS</span></div>
+          <div class="shop-product-copy"><h3>Beauty tools & accessories</h3><p>Discover handy accessories for your makeup and beauty routine.</p><span class="shop-price">Ask for price</span><button type="button" data-add-to-bag="beauty-kit">Add to bag <span aria-hidden="true">+</span></button></div>
+        </article>
+        <article class="shop-product" data-shop-product data-product-id="hair-mask" data-product-category="hair" data-product-name="Nourishing hair mask">
+          <div class="shop-product-image"><img src="images/cosmetic-hairmask.jpg" alt="A restorative hair mask and treatment" loading="lazy"><span>HAIR & WIGS</span></div>
+          <div class="shop-product-copy"><h3>Nourishing hair mask</h3><p>Deep-conditioning care for a little extra love on wash day.</p><span class="shop-price">Ask for price</span><button type="button" data-add-to-bag="hair-mask">Add to bag <span aria-hidden="true">+</span></button></div>
+        </article>
+      </div>
+      <p class="shop-status" data-shop-status role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="shop-help">
+      <p class="home-eyebrow"><span></span> Need a little help?</p>
+      <h2>Not sure what<br><em>works for you?</em></h2>
+      <p>Message us with your beauty needs and we’ll help you find a good fit.</p>
+      <a class="home-button home-button-primary" href="contact.html">Ask us a question <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <dialog class="shop-cart-dialog" data-cart-dialog aria-labelledby="cart-heading">
+    <div class="shop-cart-panel">
+      <div class="shop-cart-heading">
+        <div><p class="home-eyebrow"><span></span> Your selection</p><h2 id="cart-heading">Your bag</h2></div>
+        <button type="button" class="shop-cart-close" data-cart-close aria-label="Close your bag">×</button>
+      </div>
+      <p class="shop-cart-note">We’ll confirm product availability and prices with you on WhatsApp.</p>
+      <div class="shop-cart-items" data-cart-items></div>
+      <a class="shop-checkout-button" data-cart-checkout href="https://wa.me/256704696419" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">Send order on WhatsApp <span aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
+
+  <footer class="home-footer">
+    <a href="index.html" class="home-footer-brand">Rich <span>Glam Studio</span></a>
+    <p>Beauty. Elegance. Confidence.</p>
+    <p>&copy; 2026 Rich Glam Studio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
